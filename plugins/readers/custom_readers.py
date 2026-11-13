@@ -242,7 +242,7 @@ def _tobids_parse_records(records, field_mapping, awarded_field=None):
         clean_record = {}
         for in_field, out_field in field_mapping.items():
             if in_field in record.keys():
-              if isinstance(record[in_field], list):
+                if isinstance(record[in_field], list):
                     try:
                         clean_record[out_field] = ",".join(record[in_field])
                     # if we get a list of something that isnt strings, we'll keep it as-is
