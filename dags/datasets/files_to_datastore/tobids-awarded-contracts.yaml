@@ -60,14 +60,14 @@ tobids-awarded-contracts:
           type: text
           info:
             notes: 'Used to identify and group the goods/services being procured on behalf of the City of Toronto Divisions and designated Agencies, Boards and Commissions. i.e.: Goods and Services, Professional Services, and Construction Services.'
-        - id: "Successful Supplier"
-          type: text
-          info:
-            notes: "The name of the Supplier that has been awarded the contract."
+        #- id: "Successful Supplier"
+        #  type: text
+        #  info:
+        #    notes: "The name of the Supplier that has been awarded the contract."
         - id: "Award"
-          type: text
+          type: json
           info:
-            notes: 'Prior to October 2025, this captured the total dollar amount that has been awarded to a Successful Supplier for a contract. This field now captures the initial contract value(s) for contracts awarded to a Supplier. To view the total awarded dollar amounts for new Awarded Contracts, please view the associated PDF attachment in the record.'
+            notes: 'Prior to October 2025, this captured the total dollar amount that has been awarded to a Successful Supplier for a contract. This field now captures the initial contract value(s) for contracts awarded to each Supplier. To view the total awarded dollar amounts for new Awarded Contracts, please view the associated PDF attachment in the record.'
         - id: "Award Authority Obtained Date"
           type: date
           format: "%Y-%m-%d"

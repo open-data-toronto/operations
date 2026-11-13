@@ -242,8 +242,12 @@ def _tobids_parse_records(records, field_mapping, awarded_field=None):
         clean_record = {}
         for in_field, out_field in field_mapping.items():
             if in_field in record.keys():
-                if isinstance(record[in_field], list):
-                    clean_record[out_field] = ",".join(record[in_field])
+              if isinstance(record[in_field], list):
+                    try:
+                        clean_record[out_field] = ",".join(record[in_field])
+                    # if we get a list of something that isnt strings, we'll keep it as-is
+                    except TypeError:
+                        clean_record[out_field] = record[in_field]
                 else:
                     clean_record[out_field] = record[in_field].replace("\n", " ")
             else:
@@ -306,8 +310,8 @@ def tobids_awarded_contracts():
         "Solicitation_Document_Number": "Document Number",
         "Solicitation_Document_Type": "RFx (Solicitation) Type",
         "High_Level_Category": "High Level Category",
-        "Successful_Bidder": "Successful Supplier",
-        "Award_Amount": "Award",
+        #"Successful_Bidder": "Successful Supplier",
+        "Awarded_Suppliers": "Award",
         "Date_Awarded": "Award Authority Obtained Date",
         "Client_Division": "Division",
         "Buyer_Name": "Buyer Name",
