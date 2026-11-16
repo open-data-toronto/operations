@@ -1257,7 +1257,7 @@ def gallery_projects():
     page = 1
     
     while True:
-        url = f"https://open.toronto.ca/wp-json/wp/v2/gallery-item?per_page={chunk}&page={page}"
+        url = f"https://open.toronto.ca/wp-json/wp/v2/gallery-item?per_page={chunk}&page={page}&acf_format=standard"
         response = requests.get(url)
         records = json.loads(response.text)
 
@@ -1272,6 +1272,7 @@ def gallery_projects():
                 "project_creator_social_links": record["acf"]["project_creator_social_links"],
                 "platform_tags": record["acf"]["platform_tags"],
                 "project_article": record["acf"]["project_article"],
+                "project_image": record["acf"]["project_image"],
                 "info_url": record["acf"]["info_url"],
                 "info_url_text": record["acf"]["info_url_text"],
                 "related_datasets": record["acf"]["related_datasets"],

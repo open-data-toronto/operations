@@ -61,6 +61,10 @@ open-data-gallery-projects:
           type: text
           info:
             notes: Long form description of the site; text includes HTML formatting
+        - id: project_image
+          type: text
+          info:
+            notes: Image associated with the project
         - id: info_url
           type: text
           info:
