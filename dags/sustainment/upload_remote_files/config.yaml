@@ -652,12 +652,12 @@ bicycle-cordon-count-2010-2013-2014:
     url: https://opendata.toronto.ca/transportation.services/bicycle-cordon-count/data_dictionary_cordon_count_2010_2013_2014.csv
 
 bicycle-and-micromobility-cordon-count:
-  Bicycle and Micromobility Cordon Count 2022 - Raw Data:
-    format: csv
-    url: https://opendata.toronto.ca/transportation.services/bicycle-cordon-count/opendata_cordon_count_2022_count_raw.csv
-  Bicycle and Micromobility Cordon Count 2022 - Data Dictionary:
-    format: csv
-    url: https://opendata.toronto.ca/transportation.services/bicycle-cordon-count/opendata_cordon_count_2022_data_dictionary.csv
+  2022 Classification Dictionary:
+    format: xlsx
+    url: https://opendata.toronto.ca/transportation.services/bicycle-cordon-count/cordon_count_2022_classification_dictionary.xlsx
+  2024 Classification Dictionary:
+    format: xlsx
+    url: https://opendata.toronto.ca/transportation.services/bicycle-cordon-count/cordon_count_2024_classification_dictionary.xlsx
 
 traffic-volumes-midblock-vehicle-speed-volume-and-classification-counts:
   svc_raw_data_class_2020_2024:
