@@ -62,6 +62,18 @@ bicycle-and-micromobility-cordon-count:
           type: text
           info:
             notes: Unique identifier for each micromobility user observed
+        - id: site_dir_uid
+          type: text
+          info:
+            notes: Unique identifier for each count station (location + direction of travel + count date combination)
+        - id: site_id
+          type: text
+          info:
+            notes: Unique identifier for each count location (unique to the cordon count program)
+        - id: direction_of_travel
+          type: text
+          info:
+            notes: Actual direction of travel of the micromobility user, regardless of what side of the road they were observed to be travelling on.
         - id: direction_main
           type: text
           info:
@@ -98,18 +110,7 @@ bicycle-and-micromobility-cordon-count:
           type: text
           info:
             notes: Boolean indiciating if micromoibility user had a child seat installed (refer to the classification dictionary)
-        - id: site_dir_uid
-          type: text
-          info:
-            notes: Unique identifier for each count station (location + direction of travel + count date combination)
-        - id: site_id
-          type: text
-          info:
-            notes: Unique identifier for each count location (unique to the cordon count program)
-        - id: direction_of_travel
-          type: text
-          info:
-            notes: Actual direction of travel of the micromobility user, regardless of what side of the road they were observed to be travelling on.
+        
     Bicycle and Micromobility Cordon Count 2022 - Count Raw:
       format: csv
       url: https://opendata.toronto.ca/transportation.services/bicycle-cordon-count/opendata_cordon_count_2022_count_raw.csv
