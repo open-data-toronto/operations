@@ -35,6 +35,7 @@ library-branch-general-information:
     # resource name
     tpl-branch-general-information:
       format: csv
+      encoding: utf-8-sig
       url: https://opendata.toronto.ca/toronto.public.library/TPL Branch With Hours - Original.csv
       attributes:
         - id: BranchCode

@@ -39,6 +39,7 @@ library-branch-space-rentals:
     # resource name
     tpl-branch-space-rentals-2024:
       format: csv
+      encoding: utf-8-sig
       url: https://opendata.toronto.ca/toronto.public.library/tpl-branch-space-rentals-2026.csv
       attributes:
         - id: Type
@@ -50,7 +51,7 @@ library-branch-space-rentals:
           info:
             notes: The name of the room.
         - id: MaxCapacity
-          type: int
+          type: text
           info:
             notes: The maximum seating capacity for rooms that are configured for theatre-style seating.
         - id: Square footage
