@@ -37,7 +37,7 @@ library-workstation-usage:
     # resource name
     tpl-workstation-usage-annual-by-branch:
       format: csv
-      url: https://opendata.toronto.ca/toronto.public.library/tpl-workstation-usage-annual-by-branch-2018-2023.csv
+      url: https://opendata.toronto.ca/toronto.public.library/tpl-workstation-usage-annual-by-branch-2018-2025.csv
       attributes:
         - id: Year
           type: int

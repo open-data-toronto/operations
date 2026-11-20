@@ -39,7 +39,7 @@ library-branch-space-rentals:
     # resource name
     tpl-branch-space-rentals-2024:
       format: csv
-      url: https://opendata.toronto.ca/toronto.public.library/tpl-branch-space-rentals-2024.csv
+      url: https://opendata.toronto.ca/toronto.public.library/tpl-branch-space-rentals-2026.csv
       attributes:
         - id: Type
           type: text
