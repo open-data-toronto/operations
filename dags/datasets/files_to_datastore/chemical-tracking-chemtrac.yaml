@@ -68,9 +68,10 @@ chemical-tracking-chemtrac:
         type: text
         info:
           notes: 'Detail description of the chemical and its effect to environment, human, animals and etc.'
-    Chemtrac Data 2024:
+    Chemtrac Data 2025:
+      encoding: latin-1
       format: csv
-      url: https://opendata.toronto.ca/toronto.public.health/chemical-tracking/2024 - chemtrac_data.csv
+      url: https://opendata.toronto.ca/toronto.public.health/chemical-tracking/2025 - chemtrac_data.csv
       attributes:
       - id: FACILITY_ID
         type: int
@@ -145,15 +146,15 @@ chemical-tracking-chemtrac:
         info:
           notes: "The name of chemical being reported on"
       - id: USE_MANUFACTURED
-        type: int
+        type: float
         info:
           notes: "The amount of the chemical used at the facility; expressed in kg"
       - id: USE_PROCESSED
-        type: int
+        type: float
         info:
           notes: "The amount of the chemical processed at the facility; expressed in kg"
       - id: USE_OTHER_USE
-        type: int
+        type: float
         info:
           notes: "The amount of the chemical involved in other uses at the facility; expressed in kg"
       - id: REL_AIR
