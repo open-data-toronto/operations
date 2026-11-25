@@ -1,0 +1,57 @@
+economic-development-and-growth-in-employment-incentive-program-recipients:
+  schedule: '0 20 7 * *'
+  dag_owner_name: Mac
+  dag_owner_email: mackenzie.nichols4@toronto.ca
+  title: Economic Development & Growth in Employment (EDGE) Incentive Program Recipients
+  date_published: '2026-11-23 10:04:41.381535'
+  refresh_rate: Quarterly
+  dataset_category: Table
+  owner_division: Economic Development & Culture
+  owner_section: Business Retention & Expansion
+  owner_unit: null
+  owner_email: null
+  civic_issues: 
+    - Fiscal responsibility
+  topics: 
+    - Business
+    - Development and infrastructure
+  tags:
+  - name: tax refund
+    vocabulary_id: null
+  information_url: https://www.toronto.ca/business-economy/business-operation-growth/business-incentives/edge-incentive-program/
+  excerpt: This dataset provides information on approved EDGE grant recipients in the City of Toronto.
+  notes: The Economic Development and Growth in Employment (EDGE) Incentive Program supports new construction or major renovation of buildings in targeted employment sectors. The program provides tax increment equivalent grants, whereby the City refunds a portion of the increase in property taxes that results from new development or redevelopments. The grants are designed to stimulate building construction and expansion within key sectors of the economy. This dataset provides information on approved EDGE grant recipients.
+  
+  resources:
+    #resource name
+    EDGE Recipients:
+      format: csv
+      encoding: utf-8-sig
+      url: https://opendata.toronto.ca/economic.development.culture/economic-development-and-growth-in-employment-edge-program-recipients/EDGE_Report.csv
+      attributes:
+        - source_name: "Approved EDGE Property "
+          target_name: "Approved EDGE Property"
+          type: text
+          info:
+            notes: The address of the approved property.
+        - id: Registered Property Owner
+          type: text
+          info:
+            notes: The registered owner of the approved property.
+        - id: First Year of Grant Period
+          type: text
+          info:
+            notes: The anticipated first year of the property's grant schedule.
+        - id: Proposed Total Gross Floor Area (sq.ft.)
+          type: int
+          info:
+            notes: The total area of all wholly enclosed floors in a building, above and below grade, measured from the exterior of the main walls at the level of each floor, including stairwells and escalators; but excluding areas used by vehicles for purposes of parking or loading, or both.
+        - id: Is the site considered a Brownfield?
+          type: text
+          info:
+            notes: Brownfield properties are vacant or underutilized places where past industrial or commercial activities may have left contamination (chemical pollution). Where remediation work is being undertaken, properties may qualify for additional tax incentives under the Brownfield Tax Remediation Assistance (BRTA) program.
+        - id: EDGE Eligible Use
+          type: text
+          info:
+            notes: "Development grants are available for buildings and facilities that are wholly or partially occupied by one of the following sectors or uses: Biomedical operations; Convergence centres; Creative industries; Film studio complexes; Food and beverage wholesaling; Incubators; Manufacturing; Scientific research and development; Tourism attractions; Transformative project"
+        
