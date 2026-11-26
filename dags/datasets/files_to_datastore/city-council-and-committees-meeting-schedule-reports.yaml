@@ -40,9 +40,9 @@ city-council-and-committees-meeting-schedule-reports:
 
   resources:
     # resource name
-    meeting-schedule-all-committees-2022-2026:
+    meeting-schedule-all-committees-2026-2030:
       format: csv
-      url: https://opendata.toronto.ca/city.clerks.office/tmmis/VW_OPEN_MEETING_SCHEDULE_2022_2026.csv
+      url: https://opendata.toronto.ca/city.clerks.office/tmmis/VW_OPEN_MEETING_SCHEDULE_2026_2030.csv
       attributes:
         - id: Term
           type: text

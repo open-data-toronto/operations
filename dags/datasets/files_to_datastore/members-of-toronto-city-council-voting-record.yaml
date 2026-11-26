@@ -50,10 +50,10 @@ members-of-toronto-city-council-voting-record:
 
   resources:
     # resource name
-    member-voting-record-2022-2026:
+    member-voting-record-2026-2030:
       format: csv
       custom_reader: members_of_toronto_city_council_voting_record
-      url: https://opendata.toronto.ca/city.clerks.office/tmmis/VW_OPEN_VOTE_2022_2026.csv
+      url: https://opendata.toronto.ca/city.clerks.office/tmmis/VW_OPEN_VOTE_2026_2030.csv
       attributes:
         - id: Term
           type: text

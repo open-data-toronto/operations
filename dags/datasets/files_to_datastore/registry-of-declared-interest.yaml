@@ -54,9 +54,9 @@ registry-of-declared-interest:
 
   resources:
     # resource name
-    declared-interest-2022-2026:
+    declared-interest-2026-2030:
       format: csv
-      url: https://opendata.toronto.ca/city.clerks.office/tmmis/VW_OPEN_DECLARED_INTEREST_2022_2026.csv
+      url: https://opendata.toronto.ca/city.clerks.office/tmmis/VW_OPEN_DECLARED_INTEREST_2026_2030.csv
       attributes:
         - id: Term
           type: text
