@@ -871,7 +871,7 @@ def tennis_courts_facilities():
 
 
 def members_of_toronto_city_council_voting_record():
-    url = "https://opendata.toronto.ca/city.clerks.office/tmmis/VW_OPEN_VOTE_2022_2026.csv"
+    url = "https://opendata.toronto.ca/city.clerks.office/tmmis/VW_OPEN_VOTE_2026_2030.csv"
 
     content = requests.get(url).text
     csv_file = io.StringIO(content)
