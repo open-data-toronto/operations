@@ -47,28 +47,29 @@ upcoming-and-recently-completed-affordable-housing-units:
       url: https://opendata.toronto.ca/housing.secretariat/Affordable Housing Pipeline.csv
       encoding: "latin1"
       attributes:
-      - source_name: PROJECT_ID
-        target_name: Project ID
+
+      - id: Project ID
         type: "text"
         info:
           notes: "Unique ID for the project"
-      - source_name: ADDRESSES
-        target_name: Addresses
+
+      - id: Addresses (if multiple)
         type: "text"
         info:
           notes: "For projects with multiple addresses, all addresses recorded here"
-      - source_name: ANCHOR_ADDRESS
-        target_name: Anchor Address
+
+      - id: Address
         type: "text"
         info:
           notes: "The main address which a project is geocoded under (where multiple addresses exist)"
-      - source_name: STATUS
-        target_name: Status
+
+      - id: Development Status
         type: "text"
         info:
           notes: |
             The status of the project in the development process.
-              - Pre-Planning: Project is approved for financial incentives through the City, but does not yet have a planning application under review.
+              Pre-Planning: Project is approved for financial incentives through the City, but does not yet have a planning application under review.
+
               - Planning Application Under Review: Project has an open planning application under review.
               - Approved OPAs and Zoning By-Law Amendments: Project has either an approved Official Plan or Zoning By-Law Amendment.
               - Approved Site Plan Application: Project has an approved Site Plan Application.
@@ -76,41 +77,59 @@ upcoming-and-recently-completed-affordable-housing-units:
               - Issued Building Permit: Project has been issued a Building Permit.
               - Started Construction: Toronto Building has done a final inspection, which triggers the Project to begin construction.
               - Occupied: Project has an Occupancy Permit issued for affordable units.
-      - source_name: WARD_NUMBER
-        target_name: Ward Number
+
+      - id: Ward Number
         type: "text"
         info:
           notes: "Ward number of project"
-      - source_name: WARD_NAME
-        target_name: Ward Name
+
+      - id: Ward Name
         type: "text"
         info:
           notes: "Ward Name of project"
-      - source_name: AFFORDABLE_HOMES_APPROVED
-        target_name: "Affordable Homes Approved"
+
+      - id: "Net New Affordable Homes Approved Since 2020"
         type: "text"
         info:
           notes: "The total number of affordable rental homes approved counted towards the City’s HousingTO Action Plan Target of 41,000 affordable rental homes."
-      - source_name: RENT_CONTROLLED_MARKET_UNITS_APPROVED
-        target_name: "Rent-Controlled Market Units Approved"
+
+      - id: "Rent-Controlled Market Homes Approved Since 2020"
         type: "text"
         info:
           notes: "The number of rent-controlled market rental homes approved as part of the project, which counts towards the City’s HousingTO target to create 17,500 rent-controlled market homes"
-      - source_name: RGI_HOMES_APPROVED  
-        target_name: RGI Homes Approved
+
+      - id: RGI Homes Approved Since 2020
         type: "text"
         info:
-          notes: "The number of rent-geared-to-income homes approved as part of a project. Note that this count is a subset of the Affordable Homes Approved (2020 – Present) column. These RGI Homes count towards the City’s HousingTO target to create 6,500 RGI Homes."
-      - source_name: SUPPORTIVE_UNITS  
-        target_name: Supportive Units
+          notes: "The number of rent-geared-to-income homes approved as part of a project. These RGI Homes count towards the City’s HousingTO target to create 6,500 RGI Homes."
+
+      - id: Supportive Homes Approved Since 2020
         type: "text"
         info:
-          notes: "The number of supportive units; Supportive housing provides an affordable rental home with individualized housing and social supports that help people to live independently and achieve housing stability"
-      - source_name: TORONTO_BUILDS_PORTFOLIO  
-        target_name: Toronto Builds Portfolio
+          notes: "The number of supportive homes within the project that have been approved since 2020; Supportive housing provides an affordable rental home with individualized housing and social supports that help people to live independently and achieve housing stability. These Supportive Homes count towards the City’s HousingTO target to approving 18,000 supportive homes."
+
+      - id: Advancing under Toronto Builds Portfolio
         type: "text"
         info:
           notes: "Whether these are part of the Toronto Builds Portfolio"
+
+
+      - id: Affordable Homes Approved Prior to 2020
+        type: "text"
+        info:
+          notes: "Affordable homes being delivered by a project that may have been approved pre-2020."
+
+      - id: Advancing Under Purpose Built Rental Program
+        type: "text"
+        info:
+          notes: "Indicates whether a project has been approved and is currently proceeding under the Purpose-Built Rental (PBR) Incentives Stream of the Rental Housing Supply Program (RHSP)."
+
+      - id: Market Rental Homes Advancing Under Purpose-Built Rental Program
+        type: "text"
+        info:
+          notes: "For projects advancing under the Purpose-Built Rental Program, the number of market homes being delivered."
+      
+
       - id: geometry
         type: "text"
         info:
