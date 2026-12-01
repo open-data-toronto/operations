@@ -124,7 +124,7 @@ upcoming-and-recently-completed-affordable-housing-units:
         info:
           notes: "Indicates whether a project has been approved and is currently proceeding under the Purpose-Built Rental (PBR) Incentives Stream of the Rental Housing Supply Program (RHSP)."
 
-      - id: Market Rental Homes Advancing Under Purpose-Built Rental Program
+      - id: Market Rental Homes Under Purpose-Built Rental Program
         type: "text"
         info:
           notes: "For projects advancing under the Purpose-Built Rental Program, the number of market homes being delivered."
