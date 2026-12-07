@@ -105,10 +105,18 @@ pollinateto-primary-project-garden-locations:
         type: int
         info:
           notes: Ward number
-      - id: DESCRIPTION
+      - id: STATUS
         type: text
         info:
-          notes: Description of project
+          notes: Status of project
+      - id: LINK_URL
+        type: text
+        info:
+          notes: Link URL of project
+      - id: LINK_URL_TEXT
+        type: text
+        info:
+          notes: Text for the link URL
       - id: IMAGE_NAME
         type: text
         info:
