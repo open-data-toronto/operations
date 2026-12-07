@@ -49,10 +49,10 @@ tenant-notification-for-rent-reduction:
     (iii)   No notice is required if a property is exempt from the rent reduction provisions of the Residential Tenancies Act (s.131)
   resources:
     #resource name
-    Tenant Notification for Rent Reduction 2025:
+    Tenant Notification for Rent Reduction 2026:
       format: xlsx
-      url: https://opendata.toronto.ca/revenue.services/tenant-notification-for-rent-reduction/Tenant Notification for Rent Reduction 2025.xlsx
-      sheet: Open Data Final 2025
+      url: https://opendata.toronto.ca/revenue.services/tenant-notification-for-rent-reduction/Tenant Notification for Rent Reduction 2026.xlsx
+      sheet: Open Data Final 2026
       attributes:
         - id: Street Number
           type: text

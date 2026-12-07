@@ -76,15 +76,19 @@ permanent-bicycle-counters:
         - id: direction          
           type: text
           info:
-            notes: Closest cardinal direction of bike flow.
+            notes: Primary direction of travel associated with the bicycle count data. When bidirectional=True, this refers to the direction in which cyclists are actually traveling. When bidirectional=False, this refers to the primary direction of travel associated with the lane in which the detector is situated, typically determined by the side of the road or path on which the detector is located.
         - id: linear_name_full          
           type: text
           info:
-            notes: Linear name full from Toronto Centreline (TCL)
+            notes: Name of street on which the detector is located, or the nearest parallel street adjacent to the cycle track / multi-use path on which the detector is located.
         - id: side_street          
           type: text
           info:
-            notes: Nearest side street to sensor flow.
+            notes: Nearest cross street to the detector location.
+        - id: bidirectional          
+          type: text
+          info:
+            notes: Indicates whether opposing directions share the same path (True) or are separated by distance or a physical barrier (False)
         - id: longitude          
           type: float
           info:
@@ -96,35 +100,35 @@ permanent-bicycle-counters:
         - id: centreline_id          
           type: int
           info:
-            notes: centreline_id corresponding to Toronto Centreline (TCL)
+            notes: Unique identifier of the Toronto Centreline (TCL)[https://open.toronto.ca/dataset/toronto-centreline-tcl/] corresponding to the name of street on which the detector is located, or the nearest parallel street adjacent to the cycle track / multi-use path on which the detector is located.
         - id: bin_size          
           type: text
           info:
-            notes: Size of smallest datetime bin recorded by sensor.
+            notes: Length of time bins into which count data are aggregated at the location in the "15-minute counts" tables.
         - id: latest_calibration_study          
           type: date
           format: "%Y-%m-%d"
           info:
-            notes: Date of latest calibration study.
+            notes: Date of latest calibration study. Data at this location have been adjusted retroactively to this date to adjust for under- or overcount. If no date is shown, the sensor at the location has not been calibrated (data have not been adjusted).
         - id: first_active          
           type: date
           format: "%Y-%m-%d"
           info:
-            notes: The earliest date the sensor produced data.
+            notes: The earliest date for which data are available at the location.
         - id: last_active          
           type: date
           format: "%Y-%m-%d"
           info:
-            notes: The most recent date of available data produced by the sensor.
+            notes: The most recent date for which data are available at the location.
         - id: date_decommissioned          
           type: date
           format: "%Y-%m-%d"
           info:
-            notes: Date decommissioned.
+            notes: The date the sensor was decommissioned, if no longer active (retired).
         - id: technology          
           type: text
           info:
-            notes: Technology of permanent sensor.
+            notes: Technology used to detect bicycles and other micromobility vehicles.
     cycling_permanent_counts_daily:
       format: csv
       url: https://opendata.toronto.ca/transportation.services/permanent-bike-counters/cycling_permanent_counts_daily.csv
@@ -140,15 +144,15 @@ permanent-bicycle-counters:
         - id: direction          
           type: text
           info:
-            notes: Closest cardinal direction of bike flow.
+            notes: Primary direction of travel associated with the bicycle count data. When bidirectional=True, this refers to the direction in which cyclists are actually traveling. When bidirectional=False, this refers to the primary direction of travel associated with the lane in which the detector is situated, typically determined by the side of the road or path on which the detector is located.
         - id: linear_name_full          
           type: text
           info:
-            notes: Full street location name
+            notes: Name of street on which the detector is located, or the nearest parallel street adjacent to the cycle track / multi-use path on which the detector is located.
         - id: side_street          
           type: text
           info:
-            notes: Name of associated side street
+            notes: Nearest cross street to the detector location.
         - id: dt          
           type: date
           format: "%Y-%m-%d"
@@ -157,7 +161,7 @@ permanent-bicycle-counters:
         - id: daily_volume          
           type: int
           info:
-            notes: Count of users on date dt.
+            notes: Total count of users in 24-hours on date dt, by direction.
     # cycling_permanent_counts_15min_1994_2024:
     #   format: csv
     #   url: https://opendata.toronto.ca/transportation.services/permanent-bike-counters/cycling_permanent_counts_15min_1994_2024.csv
@@ -182,16 +186,16 @@ permanent-bicycle-counters:
         - id: location_dir_id         
           type: text
           info:
-            notes: Unique ID for location and direction for joining to data tables.        
+            notes: Unique ID for location and direction for joining to cycling_permanent_counts_locations.
         - id: datetime_bin          
           type: timestamp
           format: "%Y-%m-%d %H:%M:%S"
           info:
-            notes:  The date-time at which the record begins. See bin_size in sites table for size of bin.
+            notes: The date-time at which the record begins. See bin_size in sites table for size of bin.
         - id: bin_volume          
           type: int
           info:
-            notes: Count of users.
+            notes: Count of users in datetime_bin.
     cycling_permanent_counts_15min_2025_2026:
       format: csv
       url: https://opendata.toronto.ca/transportation.services/permanent-bike-counters/cycling_permanent_counts_15min_2025_2026.csv
@@ -199,16 +203,16 @@ permanent-bicycle-counters:
         - id: location_dir_id         
           type: text
           info:
-            notes: Unique ID for location and direction for joining to data tables.        
+            notes: Unique ID for location and direction for joining to cycling_permanent_counts_locations.
         - id: datetime_bin          
           type: timestamp
           format: "%Y-%m-%d %H:%M:%S"
           info:
-            notes:  The date-time at which the record begins. See bin_size in sites table for size of bin.
+            notes: The date-time at which the record begins. See bin_size in sites table for size of bin.
         - id: bin_volume          
           type: int
           info:
-            notes: Count of users.
+            notes: Count of users in datetime_bin.
     cycling_permanent_counts_15min_2026_2027:
       format: csv
       url: https://opendata.toronto.ca/transportation.services/permanent-bike-counters/cycling_permanent_counts_15min_2026_2027.csv
@@ -216,13 +220,13 @@ permanent-bicycle-counters:
         - id: location_dir_id         
           type: text
           info:
-            notes: Unique ID for location and direction for joining to data tables.        
+            notes: Unique ID for location and direction for joining to cycling_permanent_counts_locations.
         - id: datetime_bin          
           type: timestamp
           format: "%Y-%m-%d %H:%M:%S"
           info:
-            notes:  The date-time at which the record begins. See bin_size in sites table for size of bin.
+            notes: The date-time at which the record begins. See bin_size in sites table for size of bin.
         - id: bin_volume          
           type: int
           info:
-            notes: Count of users.
+            notes: Count of users in datetime_bin.
