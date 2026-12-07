@@ -33,10 +33,10 @@ elections-voting-locations:
     
   resources:
     # resource name
-    voting-locations-2023:
+    voting-locations-2026:
       format: geojson
       agol: true
-      url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/45
+      url: https://services3.arcgis.com/b9WvedVPoizGfvfD/ArcGIS/rest/services/COTGEO_VOTING_LOCATION_2026/FeatureServer/0
       attributes:
         - id: POINT_ID
           type: float
