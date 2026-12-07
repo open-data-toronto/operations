@@ -28,17 +28,17 @@ elections-subdivisions:
       vocabulary_id: null
 
   information_url: null
-  excerpt: Polygon shapefiles that depicts the Election Polling Subdivisions for the 2023 Mayoral By-election, 2022, 2018, 2014, 2010 and 2006 General Municipal Elections for the City of Toronto.
+  excerpt: Spatial data that depicts the Election Polling Subdivisions for the Mayoral and General elections since 2006, including by-elections, in the City of Toronto.
   limitations: null
   notes: |
-    Polygon shapefiles that depicts the Election Polling Subdivisions for the 2023 Mayoral By-election, 2022, 2018, 2014, 2010 and 2006 General Municipal Elections for the City of Toronto. The files work well with the GCC Centreline file and the address points file.
+    Spatial data that depicts the Election Polling Subdivisions for the Mayoral and General elections since 2006, including by-elections, in the City of Toronto. The files work well with [Centreline data](https://open.toronto.ca/dataset/toronto-centreline-tcl/) and the [address points](https://open.toronto.ca/dataset/address-points-municipal-toronto-one-address-repository/) data.
     
   resources:
     # resource name
-    voting-subdivisions-2023:
+    voting-subdivisions-2026:
       format: geojson
       agol: true
-      url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/46
+      url: https://services3.arcgis.com/b9WvedVPoizGfvfD/ArcGIS/rest/services/COTGEO_VOTING_SUBDIVISION_2026/FeatureServer/0
       attributes:
         - id: AREA_ID
           type: float
@@ -100,413 +100,478 @@ elections-subdivisions:
           type: "text"
           info:
             notes: ""
-      voting-subdivisions-2022:
-        format: geojson
-        agol: true
-        url: https://services3.arcgis.com/b9WvedVPoizGfvfD/arcgis/rest/services/COTGEO_VOTING_SUBDIVISION/FeatureServer/0
-        attributes:
-          - id: AREA_ID
-            type: float
-            info:
-              notes: ""
-          - id: AREA_ATTR_ID
-            type: float
-            info:
-              notes: ""
-          - id: AREA_TYPE_ID
-            type: float
-            info:
-              notes: ""
-          - id: PARENT_AREA_ID
-            type: float
-            info:
-              notes: ""
-          - id: AREA_TYPE
-            type: text
-            info:
-              notes: ""
-          - id: AREA_CLASS_ID
-            type: float
-            info:
-              notes: ""
-          - id: AREA_CLASS
-            type: text
-            info:
-              notes: ""
-          - id: AREA_SHORT_CODE
-            type: text
-            info:
-              notes: ""
-          - id: AREA_LONG_CODE
-            type: text
-            info:
-              notes: ""
-          - id: AREA_NAME
-            type: text
-            info:
-              notes: ""
-          - id: AREA_DESC
-            type: text
-            info:
-              notes: ""
-          - id: FEATURE_CODE
-            type: int
-            info:
-              notes: ""
-          - id: FEATURE_CODE_DESC
-            type: text
-            info:
-              notes: ""
-          - id: VOTER_COUNT
-            type: int
-            info:
-              notes: ""
-          - id: "geometry"
-            type: "text"
-            info:
-              notes: ""
-    voting-subdivisions-2022:
-      format: geojson
-      agol: true
-      url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/43
-      attributes:
-        - id: AREA_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_ATTR_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_TYPE_ID
-          type: float
-          info:
-            notes: ""
-        - id: PARENT_AREA_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_TYPE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_CLASS_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_CLASS
-          type: text
-          info:
-            notes: ""
-        - id: AREA_SHORT_CODE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_LONG_CODE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_NAME
-          type: text
-          info:
-            notes: ""
-        - id: AREA_DESC
-          type: text
-          info:
-            notes: ""
-        - id: FEATURE_CODE
-          type: int
-          info:
-            notes: ""
-        - id: FEATURE_CODE_DESC
-          type: text
-          info:
-            notes: ""
-        - id: VOTER_COUNT
-          type: int
-          info:
-            notes: ""
-        - id: "geometry"
-          type: "text"
-          info:
-            notes: ""
-      voting-subdivisions-2022:
-        format: geojson
-        agol: true
-        url: https://services3.arcgis.com/b9WvedVPoizGfvfD/arcgis/rest/services/COTGEO_VOTING_SUBDIVISION/FeatureServer/0
-        attributes:
-          - id: AREA_ID
-            type: float
-            info:
-              notes: ""
-          - id: AREA_ATTR_ID
-            type: float
-            info:
-              notes: ""
-          - id: AREA_TYPE_ID
-            type: float
-            info:
-              notes: ""
-          - id: PARENT_AREA_ID
-            type: float
-            info:
-              notes: ""
-          - id: AREA_TYPE
-            type: text
-            info:
-              notes: ""
-          - id: AREA_CLASS_ID
-            type: float
-            info:
-              notes: ""
-          - id: AREA_CLASS
-            type: text
-            info:
-              notes: ""
-          - id: AREA_SHORT_CODE
-            type: text
-            info:
-              notes: ""
-          - id: AREA_LONG_CODE
-            type: text
-            info:
-              notes: ""
-          - id: AREA_NAME
-            type: text
-            info:
-              notes: ""
-          - id: AREA_DESC
-            type: text
-            info:
-              notes: ""
-          - id: FEATURE_CODE
-            type: int
-            info:
-              notes: ""
-          - id: FEATURE_CODE_DESC
-            type: text
-            info:
-              notes: ""
-          - id: VOTER_COUNT
-            type: int
-            info:
-              notes: ""
-          - id: "geometry"
-            type: "text"
-            info:
-              notes: ""
-    voting-subdivisions-2018:
-      format: geojson
-      agol: true
-      url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/34
-      attributes:
-        - id: AREA_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_ATTR_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_TYPE_ID
-          type: float
-          info:
-            notes: ""
-        - id: PARENT_AREA_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_TYPE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_CLASS_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_CLASS
-          type: text
-          info:
-            notes: ""
-        - id: AREA_SHORT_CODE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_LONG_CODE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_NAME
-          type: text
-          info:
-            notes: ""
-        - id: AREA_DESC
-          type: text
-          info:
-            notes: ""
-        - id: FEATURE_CODE
-          type: int
-          info:
-            notes: ""
-        - id: FEATURE_CODE_DESC
-          type: text
-          info:
-            notes: ""
-        - id: VOTER_COUNT
-          type: int
-          info:
-            notes: ""
-        - id: "geometry"
-          type: "text"
-          info:
-            notes: ""
-    voting-subdivisions-2014:
-      format: geojson
-      agol: true
-      url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/27
-      attributes:
-        - id: AREA_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_ATTR_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_TYPE_ID
-          type: float
-          info:
-            notes: ""
-        - id: PARENT_AREA_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_TYPE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_CLASS_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_CLASS
-          type: text
-          info:
-            notes: ""
-        - id: AREA_SHORT_CODE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_LONG_CODE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_NAME
-          type: text
-          info:
-            notes: ""
-        - id: AREA_DESC
-          type: text
-          info:
-            notes: ""
-        - id: FEATURE_CODE
-          type: int
-          info:
-            notes: ""
-        - id: FEATURE_CODE_DESC
-          type: text
-          info:
-            notes: ""
-        - id: VOTER_COUNT
-          type: int
-          info:
-            notes: ""
-        - id: "geometry"
-          type: "text"
-          info:
-            notes: ""
-    voting-subdivisions-2010:
-      format: geojson
-      agol: true
-      url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/24
-      attributes:
-        - id: AREA_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_ATTR_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_TYPE_ID
-          type: float
-          info:
-            notes: ""
-        - id: PARENT_AREA_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_TYPE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_CLASS_ID
-          type: float
-          info:
-            notes: ""
-        - id: AREA_CLASS
-          type: text
-          info:
-            notes: ""
-        - id: AREA_SHORT_CODE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_LONG_CODE
-          type: text
-          info:
-            notes: ""
-        - id: AREA_NAME
-          type: text
-          info:
-            notes: ""
-        - id: AREA_DESC
-          type: text
-          info:
-            notes: ""
-        - id: FEATURE_CODE
-          type: int
-          info:
-            notes: ""
-        - id: FEATURE_CODE_DESC
-          type: text
-          info:
-            notes: ""
-        - id: "geometry"
-          type: "text"
-          info:
-            notes: ""
-    #voting-subdivisions-2006:
-    #  format: geojson
-    #  agol: true
-    #  url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/21
-    #  attributes:
-    #    - id: AREA_ID
-    #      type: float
-    #      info:
-    #        notes: ""
-    #    - id: AREA_ATTR_ID
-    #      type: float
-    #      info:
-    #        notes: ""
-    #    - id: AREA_TYPE_ID
-    #      type: float
-    #      info:
-    #        notes: ""
-    #    - id: PARENT_AREA_ID
-    #      type: float
-    #      info:
-    #        notes: ""        
+  #  voting-subdivisions-2023:
+  #    format: geojson
+  #    agol: true
+  #    url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/46
+  #    attributes:
+  #      - id: AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_ATTR_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: PARENT_AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_SHORT_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_LONG_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_NAME
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: VOTER_COUNT
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: "geometry"
+  #        type: "text"
+  #        info:
+  #          notes: ""
+  #    voting-subdivisions-2022:
+  #      format: geojson
+  #      agol: true
+  #      url: https://services3.arcgis.com/b9WvedVPoizGfvfD/arcgis/rest/services/COTGEO_VOTING_SUBDIVISION/FeatureServer/0
+  #      attributes:
+  #        - id: AREA_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: AREA_ATTR_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: AREA_TYPE_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: PARENT_AREA_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: AREA_TYPE
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_CLASS_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: AREA_CLASS
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_SHORT_CODE
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_LONG_CODE
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_NAME
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_DESC
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: FEATURE_CODE
+  #          type: int
+  #          info:
+  #            notes: ""
+  #        - id: FEATURE_CODE_DESC
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: VOTER_COUNT
+  #          type: int
+  #          info:
+  #            notes: ""
+  #        - id: "geometry"
+  #          type: "text"
+  #          info:
+  #            notes: ""
+  #  voting-subdivisions-2022:
+  #    format: geojson
+  #    agol: true
+  #    url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/43
+  #    attributes:
+  #      - id: AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_ATTR_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: PARENT_AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_SHORT_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_LONG_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_NAME
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: VOTER_COUNT
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: "geometry"
+  #        type: "text"
+  #        info:
+  #          notes: ""
+  #    voting-subdivisions-2022:
+  #      format: geojson
+  #      agol: true
+  #      url: https://services3.arcgis.com/b9WvedVPoizGfvfD/arcgis/rest/services/COTGEO_VOTING_SUBDIVISION/FeatureServer/0
+  #      attributes:
+  #        - id: AREA_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: AREA_ATTR_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: AREA_TYPE_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: PARENT_AREA_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: AREA_TYPE
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_CLASS_ID
+  #          type: float
+  #          info:
+  #            notes: ""
+  #        - id: AREA_CLASS
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_SHORT_CODE
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_LONG_CODE
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_NAME
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: AREA_DESC
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: FEATURE_CODE
+  #          type: int
+  #          info:
+  #            notes: ""
+  #        - id: FEATURE_CODE_DESC
+  #          type: text
+  #          info:
+  #            notes: ""
+  #        - id: VOTER_COUNT
+  #          type: int
+  #          info:
+  #            notes: ""
+  #        - id: "geometry"
+  #          type: "text"
+  #          info:
+  #            notes: ""
+  #  voting-subdivisions-2018:
+  #    format: geojson
+  #    agol: true
+  #    url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/34
+  #    attributes:
+  #      - id: AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_ATTR_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: PARENT_AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_SHORT_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_LONG_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_NAME
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: VOTER_COUNT
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: "geometry"
+  #        type: "text"
+  #        info:
+  #          notes: ""
+  #  voting-subdivisions-2014:
+  #    format: geojson
+  #    agol: true
+  #    url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/27
+  #    attributes:
+  #      - id: AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_ATTR_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: PARENT_AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_SHORT_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_LONG_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_NAME
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: VOTER_COUNT
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: "geometry"
+  #        type: "text"
+  #        info:
+  #          notes: ""
+  #  voting-subdivisions-2010:
+  #    format: geojson
+  #    agol: true
+  #    url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/24
+  #    attributes:
+  #      - id: AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_ATTR_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: PARENT_AREA_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_TYPE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS_ID
+  #        type: float
+  #        info:
+  #          notes: ""
+  #      - id: AREA_CLASS
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_SHORT_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_LONG_CODE
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_NAME
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: AREA_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE
+  #        type: int
+  #        info:
+  #          notes: ""
+  #      - id: FEATURE_CODE_DESC
+  #        type: text
+  #        info:
+  #          notes: ""
+  #      - id: "geometry"
+  #        type: "text"
+  #        info:
+  #          notes: ""
+  #  #voting-subdivisions-2006:
+  #  #  format: geojson
+  #  #  agol: true
+  #  #  url: https://gis.toronto.ca/arcgis/rest/services/cot_geospatial6/FeatureServer/21
+  #  #  attributes:
+  #  #    - id: AREA_ID
+  #  #      type: float
+  #  #      info:
+  #  #        notes: ""
+  #  #    - id: AREA_ATTR_ID
+  #  #      type: float
+  #  #      info:
+  #  #        notes: ""
+  #  #    - id: AREA_TYPE_ID
+  #  #      type: float
+  #  #      info:
+  #  #        notes: ""
+  #  #    - id: PARENT_AREA_ID
+  #  #      type: float
+  #  #      info:
+  #  #        notes: ""        
     #    - id: AREA_SHORT_CODE
     #      type: text
     #      info:
