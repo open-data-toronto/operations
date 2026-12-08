@@ -8,14 +8,14 @@ street-tree-data:
   # mandatory package attributes
   title: "Street Tree Data"
   date_published: "2019-07-23 14:18:24.389728"
-  refresh_rate: Annually
+  refresh_rate: As available
   dataset_category: Map
 
   # optional package attributes
-  owner_division: Parks, Forestry & Recreation
+  owner_division: Environment, Climate, and Forestry
   owner_section: null
   owner_unit: null
-  owner_email: opendata@toronto.ca 
+  owner_email: Vojka.Miladinovic@toronto.ca
 
   civic_issues: null
   topics: 
@@ -45,70 +45,116 @@ street-tree-data:
      
   resources:
     # resource name
-    Street Tree Data:
+    Current Street Tree Data:
       agol: True
       format: geojson
-      url: https://services3.arcgis.com/b9WvedVPoizGfvfD/arcgis/rest/services/COTGEO_TMMS_TREE/FeatureServer/0
+      url: https://services3.arcgis.com/b9WvedVPoizGfvfD/ArcGIS/rest/services/COTGEO_UFM_TREE/FeatureServer/0
       attributes:
-        - id: "OBJECTID"
-          type: "int"
+        - id: "ASSET_NAME"
+          type: text
           info:
-            notes: ""
-        - id: "STRUCTID"
-          type: "text"
+            notes: "Working name of the tree"
+        - id: "ADDRESS_STREET_NUMBER"
+          type: int
           info:
-            notes: ""
-        - id: "ADDRESS"
-          type: "int"
+            notes: "Address number of the address of the property immediately adjacent to the tree"
+        - id: "ADDRESS_SUFFIX"
+          type: text
           info:
-            notes: ""
-        - id: "STREETNAME"
-          type: "text"
+            notes: "If available, address's suffix of the address of the property immediately adjacent to the tree"
+        - id: "ADDRESS_STREET_NAME"
+          type: text
           info:
-            notes: ""
-        - id: "CROSSSTREET1"
-          type: "text"
-          info:
-            notes: ""
-        - id: "CROSSSTREET2"
-          type: "text"
-          info:
-            notes: ""
-        - id: "SUFFIX"
-          type: "text"
-          info:
-            notes: ""
-        - id: "UNIT_NUMBER"
-          type: "text"
-          info:
-            notes: ""
-        - id: "TREE_POSITION_NUMBER"
-          type: "int"
-          info:
-            notes: ""
-        - id: "SITE"
-          type: "text"
-          info:
-            notes: ""
+            notes: "Street name of the address of the property immediately adjacent to the tree"
         - id: "WARD"
-          type: "text"
+          type: text
           info:
-            notes: ""
-        - id: "BOTANICAL_NAME"
-          type: "text"
+            notes: "Ward number the tree is in"
+        - id: "SPECIES_CODE"
+          type: text
           info:
-            notes: ""
-        - id: "COMMON_NAME"
-          type: "text"
+            notes: "Short code used for the tree (e.g. SW for spruce, white.)"
+        - id: "SPECIES_COMMON_NAME"
+          type: text
           info:
-            notes: ""
-        - id: "DBH_TRUNK"
-          type: "int"
+            notes: "Common name of the tree"
+        - id: "TREE_SIZE_DBH"
+          type: float
           info:
-            notes: ""
-        - id: "geometry"
-          type: "text"
+            notes: "The tree diameter in centimeters measured at 1.4 m from the ground. This measurement, also referred to as DBH,  is the industry standard for identifying the tree size."
+        - id: "GROWING_ENVIRONMENT_TYPE"
+          type: text
           info:
-            notes: ""
+            notes: "Growing Environment Type which can be one of the following:  turf; container; tree pit; natural area etc."
+        - id: "EWMS_ID"
+          type: text
+          info:
+            notes: "The inventory number in the relevant work management system"
+        
+    #Street Tree Data:
+    #  agol: True
+    #  format: geojson
+    #  url: https://services3.arcgis.com/b9WvedVPoizGfvfD/arcgis/rest/services/COTGEO_TMMS_TREE/FeatureServer/0
+    #  attributes:
+    #    - id: "OBJECTID"
+    #      type: "int"
+    #      info:
+    #        notes: ""
+    #    - id: "STRUCTID"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "ADDRESS"
+    #      type: "int"
+    #      info:
+    #        notes: ""
+    #    - id: "STREETNAME"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "CROSSSTREET1"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "CROSSSTREET2"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "SUFFIX"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "UNIT_NUMBER"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "TREE_POSITION_NUMBER"
+    #      type: "int"
+    #      info:
+    #        notes: ""
+    #    - id: "SITE"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "WARD"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "BOTANICAL_NAME"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "COMMON_NAME"
+    #      type: "text"
+    #      info:
+    #        notes: ""
+    #    - id: "DBH_TRUNK"
+    #      type: "int"
+    #      info:
+    #        notes: ""
+    #    - id: "geometry"
+    #      type: "text"
+    #      info:
+    #        notes: ""
         
         
