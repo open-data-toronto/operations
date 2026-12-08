@@ -90,7 +90,10 @@ street-tree-data:
           type: text
           info:
             notes: "The inventory number in the relevant work management system"
-        
+        - id: "geometry"
+          type: text
+          info:
+            notes: null
     #Street Tree Data:
     #  agol: True
     #  format: geojson
