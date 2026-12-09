@@ -21,7 +21,7 @@ small-business-property-tax-subclass-eligible-properties:
     business property tax subclass. This dataset includes all eligible properties
     in the small business property tax subclass from 2022 and beyond. The list of
     properties was determined in accordance with City of Toronto By-law 924-2021. '
-  schedule: '5 5 * * 1'
+  schedule: '5 5 2 1 *'
   resources:
     Small Business Subclass Report - since 2026:
       format: csv
