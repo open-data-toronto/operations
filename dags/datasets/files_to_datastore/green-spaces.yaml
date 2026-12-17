@@ -53,44 +53,43 @@ green-spaces:
       format: geojson
       url: https://services3.arcgis.com/b9WvedVPoizGfvfD/ArcGIS/rest/services/COTGEO_CITY_GREEN_SPACE/FeatureServer/0
       attributes:
-        - id: "AREA_ID"
-          type: "int"
-          info:
-            notes: ""
-        - id: "AREA_ATTR_ID"
-          type: "int"
-          info:
-            notes: ""
-        - id: "PARENT_AREA_ID"
-          type: "int"
-          info:
-            notes: ""
-
-        - id: "AREA_CLASS_ID"
-          type: "float"
-          info:
-            notes: ""
+        #- id: "AREA_ID"
+        #  type: "int"
+        #  info:
+        #    notes: ""
+        #- id: "AREA_ATTR_ID"
+        #  type: "int"
+        #  info:
+        #    notes: ""
+        #- id: "PARENT_AREA_ID"
+        #  type: "int"
+        #  info:
+        #    notes: ""
+        #- id: "AREA_CLASS_ID"
+        #  type: "float"
+        #  info:
+        #    notes: ""
         - id: "AREA_CLASS"
           type: "text"
           info:
-            notes: ""
+            notes: "Category of the green space"
             
-        - id: "AREA_SHORT_CODE"
-          type: "text"
-          info:
-            notes: ""
-        - id: "AREA_LONG_CODE"
-          type: "text"
-          info:
-            notes: ""
+        #- id: "AREA_SHORT_CODE"
+        #  type: "text"
+        #  info:
+        #    notes: ""
+        #- id: "AREA_LONG_CODE"
+        #  type: "text"
+        #  info:
+        #    notes: ""
         - id: "AREA_NAME"
           type: "text"
           info:
             notes: ""
-        - id: "AREA_DESC"
-          type: "text"
-          info:
-            notes: ""
+        #- id: "AREA_DESC"
+        #  type: "text"
+        #  info:
+        #    notes: ""
         - id: "OBJECTID"
           type: "float"
           info:
