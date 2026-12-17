@@ -42,31 +42,31 @@ neighbourhoods:
         - id: "AREA_ID"
           type: "int"
           info:
-            notes: ""
+            notes: "ID of the area"
         - id: "AREA_ATTR_ID"
           type: "int"
           info:
-            notes: ""
-        - id: "PARENT_AREA_ID"
-          type: "int"
-          info:
-            notes: ""
-        - id: "AREA_SHORT_CODE"
-          type: "text"
-          info:
-            notes: ""
+            notes: "ID of the area attribute"
+        #- id: "PARENT_AREA_ID"
+        #  type: "int"
+        #  info:
+        #    notes: ""
+        #- id: "AREA_SHORT_CODE"
+        #  type: "text"
+        #  info:
+        #    notes: ""
         - id: "AREA_LONG_CODE"
           type: "text"
           info:
-            notes: ""
+            notes: "Neighbourhood code"
         - id: "AREA_NAME"
           type: "text"
           info:
-            notes: ""
-        - id: "AREA_DESC"
-          type: "text"
-          info:
-            notes: ""
+            notes: "Neighbourhood name"
+        #- id: "AREA_DESC"
+        #  type: "text"
+        #  info:
+        #    notes: ""
         - id: "CLASSIFICATION"
           type: "text"
           info:
@@ -75,10 +75,10 @@ neighbourhoods:
           type: "text"
           info:
             notes: "Classification code of specified area. Possible values are: null, Emerging Neighbourhood (EN), and Neighbourhood Improvement Area (NIA)"
-        - id: "OBJECTID"
-          type: "float"
-          info:
-            notes: ""
+        #- id: "OBJECTID"
+        #  type: "float"
+        #  info:
+        #    notes: ""
         - id: "geometry"
           type: "text"
           info:

@@ -54,77 +54,77 @@ neighbourhood-improvement-areas:
       - id: AREA_ID
         type: float
         info:
-          notes: ''
-      - id: DATE_EFFECTIVE
-        type: timestamp
-        format: epoch
-        info:
-          notes: ''
-      - id: DATE_EXPIRY
-        type: timestamp
-        format: epoch
-        info:
-          notes: ''
+          notes: 'ID of the area'
+      #- id: DATE_EFFECTIVE
+      #  type: timestamp
+      #  format: epoch
+      #  info:
+      #    notes: ''
+      #- id: DATE_EXPIRY
+      #  type: timestamp
+      #  format: epoch
+      #  info:
+      #    notes: ''
       - id: AREA_ATTR_ID
         type: float
         info:
-          notes: ''
-      - id: AREA_TYPE_ID
-        type: float
-        info:
-          notes: ''
-      - id: PARENT_AREA_ID
-        type: float
-        info:
-          notes: ''
-      - id: AREA_TYPE
-        type: text
-        info:
-          notes: ''
-      - id: AREA_CLASS_ID
-        type: float
-        info:
-          notes: ''
-      - id: AREA_CLASS
-        type: text
-        info:
-          notes: ''
-      - id: AREA_SHORT_CODE
-        type: text
-        info:
-          notes: ''
+          notes: 'ID of the area attribute'
+      #- id: AREA_TYPE_ID
+      #  type: float
+      #  info:
+      #    notes: ''
+      #- id: PARENT_AREA_ID
+      #  type: float
+      #  info:
+      #    notes: ''
+      #- id: AREA_TYPE
+      #  type: text
+      #  info:
+      #    notes: ''
+      #- id: AREA_CLASS_ID
+      #  type: float
+      #  info:
+      #    notes: ''
+      #- id: AREA_CLASS
+      #  type: text
+      #  info:
+      #    notes: ''
+      #- id: AREA_SHORT_CODE
+      #  type: text
+      #  info:
+      #    notes: ''
       - id: AREA_LONG_CODE
         type: text
         info:
-          notes: ''
+          notes: 'NIA code'
       - id: AREA_NAME
         type: text
         info:
-          notes: ''
-      - id: AREA_DESC
-        type: text
-        info:
-          notes: ''
-      - id: FEATURE_CODE
-        type: int
-        info:
-          notes: ''
-      - id: FEATURE_CODE_DESC
-        type: text
-        info:
-          notes: ''
-      - id: TRANS_ID_CREATE
-        type: float
-        info:
-          notes: ''
-      - id: TRANS_ID_EXPIRE
-        type: float
-        info:
-          notes: ''
-      - id: OBJECTID
-        type: int
-        info:
-          notes: ''
+          notes: 'NIA Name'
+      #- id: AREA_DESC
+      #  type: text
+      #  info:
+      #    notes: ''
+      #- id: FEATURE_CODE
+      #  type: int
+      #  info:
+      #    notes: ''
+      #- id: FEATURE_CODE_DESC
+      #  type: text
+      #  info:
+      #    notes: ''
+      #- id: TRANS_ID_CREATE
+      #  type: float
+      #  info:
+      #    notes: ''
+      #- id: TRANS_ID_EXPIRE
+      #  type: float
+      #  info:
+      #    notes: ''
+      #- id: OBJECTID
+      #  type: int
+      #  info:
+      #    notes: ''
       - id: geometry
         type: text
         info:
