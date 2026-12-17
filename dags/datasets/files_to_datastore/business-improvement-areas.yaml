@@ -42,40 +42,40 @@ business-improvement-areas:
       - id: AREA_ID
         type: float
         info:
-          notes: ''
-      - id: DATE_EFFECTIVE
-        type: timestamp
-        format: epoch
-        info:
-          notes: ''
-      - id: AREA_ATTR_ID
-        type: float
-        info:
-          notes: ''
-      - id: PARENT_AREA_ID
-        type: float
-        info:
-          notes: ''
-      - id: AREA_SHORT_CODE
-        type: text
-        info:
-          notes: ''
-      - id: AREA_LONG_CODE
-        type: text
-        info:
-          notes: ''
+          notes: 'Unique Identifier'
+      #- id: DATE_EFFECTIVE
+      #  type: timestamp
+      #  format: epoch
+      #  info:
+      #    notes: 'Date from which this is effective'
+      #- id: AREA_ATTR_ID
+      #  type: float
+      #  info:
+      #    notes: ''
+      #- id: PARENT_AREA_ID
+      #  type: float
+      #  info:
+      #    notes: ''
+      #- id: AREA_SHORT_CODE
+      #  type: text
+      #  info:
+      #    notes: ''
+      #- id: AREA_LONG_CODE
+      #  type: text
+      #  info:
+      #    notes: ''
       - id: AREA_NAME
         type: text
         info:
-          notes: ''
-      - id: AREA_DESC
-        type: text
-        info:
-          notes: ''
-      - id: OBJECTID
-        type: int
-        info:
-          notes: ''
+          notes: 'Name of the BIA'
+      #- id: AREA_DESC
+      #  type: text
+      #  info:
+      #    notes: ''
+      #- id: OBJECTID
+      #  type: int
+      #  info:
+      #    notes: ''
       - id: geometry
         type: text
         info:
