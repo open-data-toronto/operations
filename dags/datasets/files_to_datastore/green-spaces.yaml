@@ -85,7 +85,7 @@ green-spaces:
         - id: "AREA_NAME"
           type: "text"
           info:
-            notes: ""
+            notes: "Name of the green space"
         #- id: "AREA_DESC"
         #  type: "text"
         #  info:
@@ -93,7 +93,7 @@ green-spaces:
         - id: "OBJECTID"
           type: "float"
           info:
-            notes: ""
+            notes: "Unique identifier"
         - id: "geometry"
           type: "text"
           info:
