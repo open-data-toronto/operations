@@ -53,54 +53,54 @@ school-safety-zone-watch-your-speed-program-locations:
       - id: address
         type: text
         info:
-          notes: null
+          notes: "Approximate street address of the sign location"
       - id: dir
         type: text
         info:
-          notes: null
+          notes: "Cardinal direction of travel monitored by the sign (eg, NB = northbound)"
       - id: end_date
         type: timestamp
         format: "%Y-%m-%dT%H:%M:%S"
         info:
-          notes: null
+          notes: "Date the sign began operating at this location"
       - id: flash_speed
         type: text
         info:
-          notes: null
+          notes: "Date the sign stopped operating at this location. Blank means the sign is still operating."
       - id: geometry
         type: text
         info:
-          notes: null
+          notes: "Configured vehicle speed threshold at which the sign flashes"
       - id: min_speed
         type: text
         info:
-          notes: null
+          notes: "Geographic point representing the sign location"
       - id: schedule
         type: text
         info:
-          notes: null
+          notes: "Minimum vehicle speed which the sign is configured to display"
       - id: sign_id
         type: text
         info:
-          notes: null
+          notes: "Operating schedule configured for the sign"
       - id: sign_name
         type: text
         info:
-          notes: null
+          notes: "Unique identifier for the sign location; links to the detailed & summary datasets"
       - id: speed_limit
         type: text
         info:
-          notes: null
+          notes: "Non-unique name used to identify the sign"
       - id: start_date
         type: timestamp
         format: "%Y-%m-%dT%H:%M:%S"
         info:
-          notes: null
+          notes: "Posted speed limit at the sign location"
       - id: strobe_speed
         type: text
         info:
-          notes: null
+          notes: "Configured vehicle speed threshold at which the strobe activates"
       - id: ward_no
         type: text
         info:
-          notes: null
+          notes: "Toronto ward number in which the sign is located"

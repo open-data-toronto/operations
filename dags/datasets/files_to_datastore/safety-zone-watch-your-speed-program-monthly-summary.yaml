@@ -38,173 +38,173 @@ safety-zone-watch-your-speed-program-monthly-summary:
       - id: sign_id
         type: text
         info:
-          notes: null
+          notes: "Unique id for sign locationTo be matched with Sign Locations dataset"
       - id: month
         type: date
         format: "%Y-%m-%d"
         info:
-          notes: null
+          notes: "Start of the month during which the vehicle speed observations were recorded"
       - id: pct_05
         type: text
         info:
-          notes: null
+          notes: "5th percentile of observed vehicle speeds (km/h): Approximately 5% of vehicles travel at or below this speed"
       - id: pct_10
         type: text
         info:
-          notes: null
+          notes: "10th percentile of observed vehicle speeds (km/h): Approximately 10% of vehicles travel at or below this speed"
       - id: pct_15
         type: text
         info:
-          notes: null
+          notes: "15th percentile of observed vehicle speeds (km/h): Approximately 15% of vehicles travel at or below this speed"
       - id: pct_20
         type: text
         info:
-          notes: null
+          notes: "20th percentile of observed vehicle speeds (km/h): Approximately 20% of vehicles travel at or below this speed"
       - id: pct_25
         type: text
         info:
-          notes: null
+          notes: "25th percentile of observed vehicle speeds (km/h): Approximately 25% of vehicles travel at or below this speed"
       - id: pct_30
         type: text
         info:
-          notes: null
+          notes: "30th percentile of observed vehicle speeds (km/h): Approximately 30% of vehicles travel at or below this speed"
       - id: pct_35
         type: text
         info:
-          notes: null
+          notes: "35th percentile of observed vehicle speeds (km/h): Approximately 35% of vehicles travel at or below this speed"
       - id: pct_40
         type: text
         info:
-          notes: null
+          notes: "40th percentile of observed vehicle speeds (km/h): Approximately 40% of vehicles travel at or below this speed"
       - id: pct_45
         type: text
         info:
-          notes: null
+          notes: "45th percentile of observed vehicle speeds (km/h): Approximately 45% of vehicles travel at or below this speed"
       - id: pct_50
         type: text
         info:
-          notes: null
+          notes: "50th percentile of observed vehicle speeds (km/h): Approximately 50% of vehicles travel at or below this speed"
       - id: pct_55
         type: text
         info:
-          notes: null
+          notes: "55th percentile of observed vehicle speeds (km/h): Approximately 55% of vehicles travel at or below this speed"
       - id: pct_60
         type: text
         info:
-          notes: null
+          notes: "60th percentile of observed vehicle speeds (km/h): Approximately 60% of vehicles travel at or below this speed"
       - id: pct_65
         type: text
         info:
-          notes: null
+          notes: "65th percentile of observed vehicle speeds (km/h): Approximately 65% of vehicles travel at or below this speed"
       - id: pct_70
         type: text
         info:
-          notes: null
+          notes: "70th percentile of observed vehicle speeds (km/h): Approximately 70% of vehicles travel at or below this speed"
       - id: pct_75
         type: text
         info:
-          notes: null
+          notes: "75th percentile of observed vehicle speeds (km/h): Approximately 75% of vehicles travel at or below this speed"
       - id: pct_80
         type: text
         info:
-          notes: null
+          notes: "80th percentile of observed vehicle speeds (km/h): Approximately 80% of vehicles travel at or below this speed"
       - id: pct_85
         type: text
         info:
-          notes: null
+          notes: "85th percentile of observed vehicle speeds (km/h): Approximately 85% of vehicles travel at or below this speed"
       - id: pct_90
         type: text
         info:
-          notes: null
+          notes: "90th percentile of observed vehicle speeds (km/h): Approximately 90% of vehicles travel at or below this speed"
       - id: pct_95
         type: text
         info:
-          notes: null
+          notes: "95th percentile of observed vehicle speeds (km/h): Approximately 95% of vehicles travel at or below this speed"
       - id: spd_00
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 0 km/h up to but not including 5 km/h"
       - id: spd_05
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 5 km/h up to but not including 10 km/h"
       - id: spd_10
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 10 km/h up to but not including 15 km/h"
       - id: spd_15
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 15 km/h up to but not including 20 km/h"
       - id: spd_20
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 20 km/h up to but not including 25 km/h"
       - id: spd_25
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 25 km/h up to but not including 30 km/h"
       - id: spd_30
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 30 km/h up to but not including 35 km/h"
       - id: spd_35
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 35 km/h up to but not including 40 km/h"
       - id: spd_40
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 40 km/h up to but not including 45 km/h"
       - id: spd_45
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 45 km/h up to but not including 50 km/h"
       - id: spd_50
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 50 km/h up to but not including 55 km/h"
       - id: spd_55
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 55 km/h up to but not including 60 km/h"
       - id: spd_60
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 60 km/h up to but not including 65 km/h"
       - id: spd_65
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 65 km/h up to but not including 70 km/h"
       - id: spd_70
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 70 km/h up to but not including 75 km/h"
       - id: spd_75
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 75 km/h up to but not including 80 km/h"
       - id: spd_80
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 80 km/h up to but not including 85 km/h"
       - id: spd_85
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 85 km/h up to but not including 90 km/h"
       - id: spd_90
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 90 km/h up to but not including 95 km/h"
       - id: spd_95
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at speeds from 95 km/h up to but not including 100 km/h"
       - id: spd_100_and_above
         type: text
         info:
-          notes: null
+          notes: "Approximate number of vehicles observed travelling at 100 km/h or faster"
       - id: volume
         type: text
         info:
-          notes: null
+          notes: "Approximate total number of vehicles observed during the reporting period"
