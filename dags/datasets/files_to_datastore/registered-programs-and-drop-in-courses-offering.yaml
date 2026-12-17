@@ -267,10 +267,10 @@ registered-programs-and-drop-in-courses-offering:
         type: text
         info:
           notes: 'Roads intersection of the location. In the website this information in displayed as: "Near: Intersection"'
-      - id: "TTC Information"
-        type: text
-        info:
-          notes: 'TTC related guidelines'
+      #- id: "TTC Information"
+      #  type: text
+      #  info:
+      #    notes: 'TTC related guidelines'
       - id: "District"
         type: text
         info:
