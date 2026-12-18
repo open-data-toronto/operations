@@ -3,7 +3,7 @@ toronto-fire-services-run-areas:
   dag_owner_email: ''
   title: Toronto Fire Services Run Areas
   date_published: '2019-07-23 18:06:12.741188'
-  dataset_category: Table
+  dataset_category: Map
   refresh_rate: As available
   owner_division: Fire Services
   owner_section: null
