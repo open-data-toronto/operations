@@ -1,0 +1,47 @@
+toronto-fire-services-run-areas:
+  dag_owner_name: ''
+  dag_owner_email: ''
+  title: Toronto Fire Services Run Areas
+  date_published: '2019-07-23 18:06:12.741188'
+  dataset_category: Table
+  refresh_rate: As available
+  owner_division: Fire Services
+  owner_section: null
+  owner_unit: null
+  owner_email: FireAnalytics@toronto.ca
+  civic_issues: null
+  topics:
+  - Locations and mapping
+  - Public safety
+  tags:
+  - name: fire station
+    vocabulary_id: null
+  - name: first in
+    vocabulary_id: null
+  - name: run area
+    vocabulary_id: null
+  - name: toronto fire services
+    vocabulary_id: null
+  information_url: https://www.toronto.ca/community-people/public-safety-alerts/understanding-emergency-services/
+  excerpt: Run areas are a fire station's first response area.
+  limitations: null
+  notes: "A run area is a geographical area in proximity to a fire station that is\
+    \ normally served by the personnel and apparatus from that facility in the event\
+    \ of a fire, rescue or other emergency. Run area boundaries have been derived from the Computer Aided Dispatch\
+    \ (CAD) system. This data provides an approximate representation of the run\
+    \ area boundaries in the CAD system.\r\n"
+  schedule: "20 18 7 * *"
+  resources:
+    Toronto Fire Services Run Areas:
+      format: geojson
+      agol: true
+      url: https://services3.arcgis.com/b9WvedVPoizGfvfD/ArcGIS/rest/services/COTGEO_TFS_RUN_AREA/FeatureServer/0
+      attributes:
+      - id: AREA_NAME
+        type: text
+        info:
+          notes: "Name of the run area"
+      - id: geometry
+        type: text
+        info:
+          notes: null
